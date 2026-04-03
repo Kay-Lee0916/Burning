@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>饮食计划 - 科学减肥督促网</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="../index.html" class="logo">
+                    <i class="fas fa-weight"></i>
+                    <span>科学减肥督促网</span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="../index.html"><i class="fas fa-home"></i> 首页</a></li>
+                    <li><a href="knowledge.html"><i class="fas fa-book"></i> 减肥知识</a></li>
+                    <li><a href="tools.html"><i class="fas fa-calendar-check"></i> 督促工具</a></li>
+                    <li><a href="diet.html" class="active"><i class="fas fa-utensils"></i> 饮食计划</a></li>
+                    <li><a href="exercise.html"><i class="fas fa-running"></i> 运动指导</a></li>
+                    <li><a href="community.html"><i class="fas fa-users"></i> 社区支持</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <a href="login.html" class="btn btn-outline"><i class="fas fa-user"></i> 登录</a>
+                    <a href="register.html" class="btn btn-primary"><i class="fas fa-user-plus"></i> 注册</a>
+                </div>
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" style="padding: 60px 20px;">
+        <h1 style="font-size: 2.5rem; margin-bottom: 20px;">科学饮食计划</h1>
+        <p style="font-size: 1.2rem; color: #666; margin-bottom: 40px;">根据你的目标定制营养均衡的食谱，健康吃出好身材。</p>
+        
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-apple-alt"></i>
+                </div>
+                <h3 class="feature-title">低卡食谱</h3>
+                <p class="feature-desc">每日热量控制在1200-1500大卡，保证饱腹感与营养。</p>
+                <a href="#" class="btn btn-outline" style="margin-top: 15px;">查看食谱</a>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-drumstick-bite"></i>
+                </div>
+                <h3 class="feature-title">高蛋白方案</h3>
+                <p class="feature-desc">增加蛋白质摄入，维持肌肉量，提高代谢率。</p>
+                <a href="#" class="btn btn-outline" style="margin-top: 15px;">查看方案</a>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-leaf"></i>
+                </div>
+                <h3 class="feature-title">素食友好</h3>
+                <p class="feature-desc">纯素食减肥食谱，确保维生素与矿物质充足。</p>
+                <a href="#" class="btn btn-outline" style="margin-top: 15px;">查看食谱</a>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-clock"></i>
+                </div>
+                <h3 class="feature-title">间歇性断食</h3>
+                <p class="feature-desc">16:8断食法指南与食谱，利用时间窗口控制进食。</p>
+                <a href="#" class="btn btn-outline" style="margin-top: 15px;">查看指南</a>
+            </div>
+        </div>
+
+        <div style="margin-top: 50px; background: #f8f9fa; padding: 30px; border-radius: 15px;">
+            <h2><i class="fas fa-utensil-spoon"></i> 示例一日食谱</h2>
+            <table style="width: 100%; border-collapse: collapse; margin-top: 20px;">
+                <thead>
+                    <tr style="background: #4CAF50; color: white;">
+                        <th style="padding: 15px; text-align: left;">餐次</th>
+                        <th style="padding: 15px; text-align: left;">食物</th>
+                        <th style="padding: 15px; text-align: left;">热量(大卡)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr style="border-bottom: 1px solid #ddd;">
+                        <td style="padding: 15px;">早餐</td>
+                        <td style="padding: 15px;">全麦面包2片 + 鸡蛋1个 + 牛奶200ml</td>
+                        <td style="padding: 15px;">350</td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid #ddd;">
+                        <td style="padding: 15px;">午餐</td>
+                        <td style="padding: 15px;">鸡胸肉150g + 糙米饭100g + 蔬菜沙拉</td>
+                        <td style="padding: 15px;">450</td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid #ddd;">
+                        <td style="padding: 15px;">加餐</td>
+                        <td style="padding: 15px;">苹果1个 + 杏仁10颗</td>
+                        <td style="padding: 15px;">150</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 15px;">晚餐</td>
+                        <td style="padding: 15px;">清蒸鱼100g + 西兰花200g + 豆腐汤</td>
+                        <td style="padding: 15px;">400</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr style="background: #f1f1f1; font-weight: bold;">
+                        <td colspan="2" style="padding: 15px;">总计</td>
+                        <td style="padding: 15px;">1350 大卡</td>
+                    </tr>
+                </tfoot>
+            </table>
+            <p style="margin-top: 15px; color: #777;">此食谱仅供参考，请根据个人情况调整。</p>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 class="footer-title">科学减肥督促网</h3>
+                    <p class="footer-desc">我们致力于通过科学方法帮助每个人健康减肥，打造可持续的健康生活方式。</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-weixin"></i></a>
+                        <a href="#"><i class="fab fa-weibo"></i></a>
+                        <a href="#"><i class="fab fa-qq"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-subtitle">快速链接</h4>
+                    <ul class="footer-links">
+                        <li><a href="../index.html">首页</a></li>
+                        <li><a href="knowledge.html">减肥知识</a></li>
+                        <li><a href="tools.html">督促工具</a></li>
+                        <li><a href="diet.html">饮食计划</a></li>
+                        <li><a href="exercise.html">运动指导</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-subtitle">联系我们</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-envelope"></i> support@weightloss.com</li>
+                        <li><i class="fas fa-phone"></i> 400-123-4567</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 北京市海淀区科学路123号</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-subtitle">订阅资讯</h4>
+                    <p>获取最新减肥贴士与活动通知</p>
+                    <form class="subscribe-form">
+                        <input type="email" placeholder="请输入您的邮箱" required>
+                        <button type="submit" class="btn btn-primary">订阅</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 科学减肥督促网 版权所有. 设计用于教育目的.</p>
+                <p><a href="privacy.html">隐私政策</a> | <a href="terms.html">使用条款</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

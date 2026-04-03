@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>注册 - 科学减肥督促网</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        .auth-container {
+            max-width: 450px;
+            margin: 60px auto;
+            padding: 40px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        .auth-title {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #2c3e50;
+        }
+        .auth-form .form-group {
+            margin-bottom: 20px;
+        }
+        .auth-form label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: #555;
+        }
+        .auth-form input, .auth-form select {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: border 0.3s;
+        }
+        .auth-form input:focus, .auth-form select:focus {
+            border-color: #4CAF50;
+            outline: none;
+        }
+        .form-row {
+            display: flex;
+            gap: 15px;
+        }
+        .form-row .form-group {
+            flex: 1;
+        }
+        .auth-submit {
+            width: 100%;
+            padding: 14px;
+            font-size: 1rem;
+            margin-top: 10px;
+        }
+        .auth-divider {
+            text-align: center;
+            margin: 25px 0;
+            position: relative;
+            color: #999;
+        }
+        .auth-divider::before,
+        .auth-divider::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            width: 45%;
+            height: 1px;
+            background: #eee;
+        }
+        .auth-divider::before {
+            left: 0;
+        }
+        .auth-divider::after {
+            right: 0;
+        }
+        .auth-social {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 20px;
+        }
+        .auth-social-btn {
+            flex: 1;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            background: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        .auth-social-btn:hover {
+            background: #f5f5f5;
+        }
+        .auth-footer {
+            text-align: center;
+            margin-top: 25px;
+            color: #777;
+        }
+        .auth-footer a {
+            color: #4CAF50;
+            font-weight: 500;
+        }
+        .terms {
+            font-size: 0.9rem;
+            color: #666;
+            margin-top: 20px;
+        }
+        .terms a {
+            color: #4CAF50;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="../index.html" class="logo">
+                    <i class="fas fa-weight"></i>
+                    <span>科学减肥督促网</span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="../index.html"><i class="fas fa-home"></i> 首页</a></li>
+                    <li><a href="knowledge.html"><i class="fas fa-book"></i> 减肥知识</a></li>
+                    <li><a href="tools.html"><i class="fas fa-calendar-check"></i> 督促工具</a></li>
+                    <li><a href="diet.html"><i class="fas fa-utensils"></i> 饮食计划</a></li>
+                    <li><a href="exercise.html"><i class="fas fa-running"></i> 运动指导</a></li>
+                    <li><a href="community.html"><i class="fas fa-users"></i> 社区支持</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <a href="login.html" class="btn btn-outline"><i class="fas fa-user"></i> 登录</a>
+                    <a href="register.html" class="btn btn-primary active"><i class="fas fa-user-plus"></i> 注册</a>
+                </div>
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="auth-container">
+            <h1 class="auth-title">创建账户</h1>
+            <form class="auth-form" id="registerForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="firstName">姓氏</label>
+                        <input type="text" id="firstName" placeholder="如：张" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="lastName">名字</label>
+                        <input type="text" id="lastName" placeholder="如：三" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="email">邮箱地址</label>
+                    <input type="email" id="email" placeholder="请输入常用邮箱" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">密码</label>
+                    <input type="password" id="password" placeholder="至少8位字符" required>
+                </div>
+                <div class="form-group">
+                    <label for="confirmPassword">确认密码</label>
+                    <input type="password" id="confirmPassword" placeholder="再次输入密码" required>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="gender">性别</label>
+                        <select id="gender">
+                            <option value="">请选择</option>
+                            <option value="male">男</option>
+                            <option value="female">女</option>
+                            <option value="other">其他</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="age">年龄</label>
+                        <input type="number" id="age" min="10" max="100" placeholder="岁">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="goal">减肥目标 (kg)</label>
+                    <input type="number" id="goal" min="1" max="50" placeholder="例如：5">
+                </div>
+                <div class="terms">
+                    <label>
+                        <input type="checkbox" required>
+                        我同意 <a href="terms.html">服务条款</a> 和 <a href="privacy.html">隐私政策</a>
+                    </label>
+                </div>
+                <button type="submit" class="btn btn-primary auth-submit">注册</button>
+            </form>
+            <div class="auth-divider">或使用以下方式注册</div>
+            <div class="auth-social">
+                <button class="auth-social-btn">
+                    <i class="fab fa-weixin" style="color: #09bb07;"></i> 微信
+                </button>
+                <button class="auth-social-btn">
+                    <i class="fab fa-qq" style="color: #12b7f5;"></i> QQ
+                </button>
+                <button class="auth-social-btn">
+                    <i class="fab fa-weibo" style="color: #e6162d;"></i> 微博
+                </button>
+            </div>
+            <div class="auth-footer">
+                已有账户？ <a href="login.html">立即登录</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 class="footer-title">科学减肥督促网</h3>
+                    <p class="footer-desc">我们致力于通过科学方法帮助每个人健康减肥，打造可持续的健康生活方式。</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-weixin"></i></a>
+                        <a href="#"><i class="fab fa-weibo"></i></a>
+                        <a href="#"><i class="fab fa-qq"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-subtitle">快速链接</h4>
+                    <ul class="footer-links">
+                        <li><a href="../index.html">首页</a></li>
+                        <li><a href="knowledge.html">减肥知识</a></li>
+                        <li><a href="tools.html">督促工具</a></li>
+                        <li><a href="diet.html">饮食计划</a></li>
+                        <li><a href="exercise.html">运动指导</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-subtitle">联系我们</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-envelope"></i> support@weightloss.com</li>
+                        <li><i class="fas fa-phone"></i> 400-123-4567</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 北京市海淀区科学路123号</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-subtitle">订阅资讯</h4>
+                    <p>获取最新减肥贴士与活动通知</p>
+                    <form class="subscribe-form">
+                        <input type="email" placeholder="请输入您的邮箱" required>
+                        <button type="submit" class="btn btn-primary">订阅</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 科学减肥督促网 版权所有. 设计用于教育目的.</p>
+                <p><a href="privacy.html">隐私政策</a> | <a href="terms.html">使用条款</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('registerForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const password = document.getElementById('password').value;
+            const confirmPassword = document.getElementById('confirmPassword').value;
+            if (password !== confirmPassword) {
+                alert('两次输入的密码不一致');
+                return;
+            }
+            // 模拟注册成功
+            alert('注册成功！请登录您的邮箱验证账户。');
+            window.location.href = 'login.html';
+        });
+    </script>
+    <script src="../js/script.js"></script>
+</body>
+</html>

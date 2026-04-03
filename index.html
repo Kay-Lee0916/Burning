@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>科学减肥督促网 - 健康减肥，科学瘦身</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="manifest" href="pwa/manifest.json">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-weight"></i>
+                    <span>科学减肥督促网</span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active"><i class="fas fa-home"></i> 首页</a></li>
+                    <li><a href="pages/knowledge.html"><i class="fas fa-book"></i> 减肥知识</a></li>
+                    <li><a href="pages/tools.html"><i class="fas fa-calendar-check"></i> 督促工具</a></li>
+                    <li><a href="pages/diet.html"><i class="fas fa-utensils"></i> 饮食计划</a></li>
+                    <li><a href="pages/exercise.html"><i class="fas fa-running"></i> 运动指导</a></li>
+                    <li><a href="pages/community.html"><i class="fas fa-users"></i> 社区支持</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <a href="pages/login.html" class="btn btn-outline"><i class="fas fa-user"></i> 登录</a>
+                    <a href="pages/register.html" class="btn btn-primary"><i class="fas fa-user-plus"></i> 注册</a>
+                </div>
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 英雄区域 -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">科学减肥，健康瘦身</h1>
+                <p class="hero-subtitle">基于最新营养学与运动科学，提供个性化减肥方案与每日督促，助你达成理想体重。</p>
+                <div class="hero-actions">
+                    <a href="pages/register.html" class="btn btn-primary btn-large">立即开始 <i class="fas fa-arrow-right"></i></a>
+                    <a href="pages/knowledge.html" class="btn btn-secondary btn-large">了解更多</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1536922246289-88c42f957773?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="健康生活" class="hero-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- 功能特点 -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">为什么选择我们？</h2>
+            <p class="section-subtitle">我们提供全方位的科学减肥支持</p>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-clipboard-check"></i>
+                    </div>
+                    <h3 class="feature-title">个性化计划</h3>
+                    <p class="feature-desc">根据你的身体指标、生活习惯和目标，生成专属减肥方案。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bell"></i>
+                    </div>
+                    <h3 class="feature-title">智能提醒</h3>
+                    <p class="feature-desc">定时推送饮食、运动提醒，防止忘记打卡，养成好习惯。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="feature-title">进度追踪</h3>
+                    <p class="feature-desc">可视化图表展示体重、体脂变化，清晰看到每一步进步。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <h3 class="feature-title">专业指导</h3>
+                    <p class="feature-desc">营养师与健身教练在线答疑，确保减肥方法科学安全。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 减肥知识预览 -->
+    <section class="knowledge-preview">
+        <div class="container">
+            <h2 class="section-title">最新减肥知识</h2>
+            <p class="section-subtitle">了解科学原理，避免减肥误区</p>
+            <div class="articles-grid">
+                <article class="article-card">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1490818387583-1baba5e638af?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="健康饮食">
+                    </div>
+                    <div class="article-content">
+                        <h3 class="article-title">低碳水 vs 低脂肪，哪个更有效？</h3>
+                        <p class="article-excerpt">最新研究对比两种饮食模式对长期减重的影响，结果出乎意料...</p>
+                        <a href="pages/article1.html" class="article-link">阅读全文 <i class="fas fa-chevron-right"></i></a>
+                    </div>
+                </article>
+                <article class="article-card">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="运动锻炼">
+                    </div>
+                    <div class="article-content">
+                        <h3 class="article-title">HIIT训练：最短时间燃烧最多脂肪</h3>
+                        <p class="article-excerpt">高强度间歇训练的科学原理与每周计划，适合忙碌的上班族。</p>
+                        <a href="pages/article2.html" class="article-link">阅读全文 <i class="fas fa-chevron-right"></i></a>
+                    </div>
+                </article>
+                <article class="article-card">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="心理调节">
+                    </div>
+                    <div class="article-content">
+                        <h3 class="article-title">减肥心理：如何克服情绪性进食？</h3>
+                        <p class="article-excerpt">情绪与饮食的深层联系，实用技巧帮你打破压力进食的循环。</p>
+                        <a href="pages/article3.html" class="article-link">阅读全文 <i class="fas fa-chevron-right"></i></a>
+                    </div>
+                </article>
+            </div>
+            <div class="text-center">
+                <a href="pages/knowledge.html" class="btn btn-outline">查看所有文章</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 督促工具展示 -->
+    <section class="tools-showcase">
+        <div class="container">
+            <div class="tools-content">
+                <h2 class="section-title">每日督促工具</h2>
+                <p class="section-subtitle">打卡、记录、提醒，养成健康习惯</p>
+                <div class="tool-demo">
+                    <div class="tool-item">
+                        <i class="fas fa-calendar-alt"></i>
+                        <h3>减肥日历</h3>
+                        <p>记录每日饮食与运动，生成每周报告</p>
+                    </div>
+                    <div class="tool-item">
+                        <i class="fas fa-weight"></i>
+                        <h3>体重追踪</h3>
+                        <p>图表化显示体重变化趋势，激励你持续进步</p>
+                    </div>
+                    <div class="tool-item">
+                        <i class="fas fa-utensils"></i>
+                        <h3>饮食记录</h3>
+                        <p>拍照记录三餐，自动估算卡路里摄入</p>
+                    </div>
+                    <div class="tool-item">
+                        <i class="fas fa-trophy"></i>
+                        <h3>成就系统</h3>
+                        <p>完成目标获得徽章，提升减肥动力</p>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <a href="pages/tools.html" class="btn btn-primary">立即体验</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 class="footer-title">科学减肥督促网</h3>
+                    <p class="footer-desc">我们致力于通过科学方法帮助每个人健康减肥，打造可持续的健康生活方式。</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-weixin"></i></a>
+                        <a href="#"><i class="fab fa-weibo"></i></a>
+                        <a href="#"><i class="fab fa-qq"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-subtitle">快速链接</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="pages/knowledge.html">减肥知识</a></li>
+                        <li><a href="pages/tools.html">督促工具</a></li>
+                        <li><a href="pages/diet.html">饮食计划</a></li>
+                        <li><a href="pages/exercise.html">运动指导</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-subtitle">联系我们</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-envelope"></i> support@weightloss.com</li>
+                        <li><i class="fas fa-phone"></i> 400-123-4567</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 北京市海淀区科学路123号</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-subtitle">订阅资讯</h4>
+                    <p>获取最新减肥贴士与活动通知</p>
+                    <form class="subscribe-form">
+                        <input type="email" placeholder="请输入您的邮箱" required>
+                        <button type="submit" class="btn btn-primary">订阅</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 科学减肥督促网 版权所有. 设计用于教育目的.</p>
+                <p><a href="pages/privacy.html">隐私政策</a> | <a href="pages/terms.html">使用条款</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+    <script>
+        // 注册 Service Worker 以支持 PWA
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', function() {
+                navigator.serviceWorker.register('pwa/service-worker.js')
+                    .then(function(registration) {
+                        console.log('ServiceWorker 注册成功，作用域: ', registration.scope);
+                    })
+                    .catch(function(err) {
+                        console.log('ServiceWorker 注册失败: ', err);
+                    });
+            });
+        }
+    </script>
+</body>
+</html>
